@@ -1,0 +1,34 @@
+{
+    "app": {
+        "path": "\/assets\/app-jDh6xe9.js",
+        "type": "js"
+    },
+    "\/assets\/bootstrap.js": {
+        "path": "\/assets\/bootstrap-Rp68K9o.js",
+        "type": "js"
+    },
+    "\/assets\/@symfony\/stimulus-bundle\/controllers.js": {
+        "path": "\/assets\/@symfony\/stimulus-bundle\/controllers-Afna3WE.js",
+        "type": "js"
+    },
+    "@symfony\/stimulus-bundle": {
+        "path": "\/assets\/@symfony\/stimulus-bundle\/loader-V1GtHuK.js",
+        "type": "js"
+    },
+    "@hotwired\/stimulus": {
+        "path": "\/assets\/vendor\/@hotwired\/stimulus\/stimulus.index-S4zNcea.js",
+        "type": "js"
+    },
+    "scrl": {
+        "path": "\/assets\/vendor\/scrl\/scrl.index-oH4GnRf.js",
+        "type": "js"
+    },
+    "delegate-it": {
+        "path": "\/assets\/vendor\/delegate-it\/delegate-it.index-dkgh8TW.js",
+        "type": "js"
+    },
+    "path-to-regexp": {
+        "path": "\/assets\/vendor\/path-to-regexp\/path-to-regexp.index-N74m84b.js",
+        "type": "js"
+    }
+}
