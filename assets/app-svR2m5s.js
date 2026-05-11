@@ -5,17 +5,29 @@ import './bootstrap.js';
 const mobileMenuToggle = document.getElementById('mobileMenuToggle');
 const navMenu = document.getElementById('navMenu');
 
+const closeMobileMenu = () => {
+  navMenu.classList.add('hidden');
+  mobileMenuToggle.textContent = '☰';
+  mobileMenuToggle.setAttribute('aria-expanded', 'false');
+};
+
+const openMobileMenu = () => {
+  navMenu.classList.remove('hidden');
+  mobileMenuToggle.textContent = '✕';
+  mobileMenuToggle.setAttribute('aria-expanded', 'true');
+};
+
 mobileMenuToggle.addEventListener('click', () => {
-  navMenu.classList.toggle('active');
-  mobileMenuToggle.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+  if (navMenu.classList.contains('hidden')) {
+    openMobileMenu();
+  } else {
+    closeMobileMenu();
+  }
 });
 
-// Close menu when clicking on a link
-const navLinks = navMenu.querySelectorAll('a');
-navLinks.forEach(link => {
+navMenu.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => {
-    navMenu.classList.remove('active');
-    mobileMenuToggle.textContent = '☰';
+    if (window.innerWidth < 1024) closeMobileMenu();
   });
 });
 

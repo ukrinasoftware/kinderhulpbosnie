@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://ukrinasoftware.github.io/kinderhulpbosnie/sitemap.xml
